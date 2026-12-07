@@ -1,9 +1,9 @@
 class Solution:
-    def moveZeroes(self, nums: List[int]) -> None:
-
-        insert = 0
+    def moveZeroes(self, nums: list[int]) -> None:
+        j = 0
 
         for i in range(len(nums)):
             if nums[i] != 0:
-                nums[insert], nums[i] = nums[i], nums[insert]
-                insert += 1
+               nums[i],nums[j]=nums[j],nums[i]
+               j+=1
+
