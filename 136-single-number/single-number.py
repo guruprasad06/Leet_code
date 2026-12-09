@@ -1,6 +1,11 @@
 class Solution:
     def singleNumber(self, nums: list[int]) -> int:
-        c=nums[0]
-        for i in range(1,len(nums)):
-            c=c^nums[i]
-        return c
+        d={}
+        for i in nums:
+            if i not in d:
+                d[i]=1
+            else:
+                d[i]+=1
+        for i in d:
+            if d[i]==1:
+                return i
