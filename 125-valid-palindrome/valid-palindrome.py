@@ -5,5 +5,6 @@ class Solution:
         for i in s:
             if i.isalnum():
                 ans+=i.lower()
-        print(ans)     
+        print(ans)
+        print(ans[::-1])
         return ans==ans[::-1]
