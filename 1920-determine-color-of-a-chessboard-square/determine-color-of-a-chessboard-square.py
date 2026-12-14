@@ -1,5 +1,6 @@
 class Solution:
     def squareIsWhite(self, coordinates: str) -> bool:
-        row=ord(coordinates[0])-ord("a")+1
+        row=ord(coordinates[0])-97+1
         col=int(coordinates[1])
-        return True if(row+col)%2==1 else False
+        return False if (row+col)%2==0 else True
+        print(row,col)
