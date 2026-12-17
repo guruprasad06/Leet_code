@@ -6,11 +6,11 @@ class Solution:
         if len(set(pattern))!=len(set(s)):
             return False
         d={}
-        for i in range(len(pattern)):
-            if pattern[i] not in d:
-                d[pattern[i] ]=s[i]
+        for i in range(len(s)):
+            if s[i] not in d:
+                d[s[i]]=pattern[i]
             else:
-                if d[pattern[i]]!=s[i]:
+                if d[s[i]]!=pattern[i]:
                     return False
         print(d)
         return True
