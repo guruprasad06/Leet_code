@@ -3,13 +3,11 @@ class Solution:
         s=list(s)
         l=[]
         j=[]
-
         for i in range(len(s)):
             if s[i] in 'aeiouAEIOU':
                 l.append(s[i])
                 j.append(i)
         l=l[::-1]
-        print(l)
-        for i in range(len(l)):
+        for i in range(len(j)):
             s[j[i]]=l[i]
         return "".join(s)
