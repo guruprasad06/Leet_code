@@ -10,7 +10,6 @@ class Solution:
                 j.append(i)
         l=l[::-1]
         print(l)
-
         for i in range(len(l)):
             s[j[i]]=l[i]
         return "".join(s)
