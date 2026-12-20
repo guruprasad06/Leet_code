@@ -4,10 +4,11 @@ class Solution:
         l=[]
         j=[]
         for i in range(len(s)):
-            if s[i] in 'aeiouAEIOU':
+            if s[i]in 'aeiouAEIOU':
                 l.append(s[i])
                 j.append(i)
+        print(l,j)
         l=l[::-1]
-        for i in range(len(j)):
+        for i in range(len(l)):
             s[j[i]]=l[i]
         return "".join(s)
