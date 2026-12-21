@@ -6,8 +6,7 @@ class Solution:
         for i in words:
             s=""
             for j in i:
-                s=s+(l[ord(j)-97])
+                s=s+l[ord(j)-97]
             ans.append(s)
-        a=set(ans)
-        return len(a)
-
+        s=set(ans)
+        return len(s)
