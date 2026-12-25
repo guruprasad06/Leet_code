@@ -4,7 +4,7 @@ class Solution:
         l=[]
         j=[]
         for i in range(len(s)):
-            if s[i]in 'aeiouAEIOU':
+            if s[i] in 'aeiuoAEOIU':
                 l.append(s[i])
                 j.append(i)
         print(l,j)
